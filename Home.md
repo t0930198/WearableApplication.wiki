@@ -1,5 +1,6 @@
 #Separate app into visual and hearing app
 以WEARABLEAPPLICATION_VISUAL為例
+
 1. 清除wearableapplication_visual專案內容
 2. 複製完整wearableapplication進去
 3. 用Android Studio 打開wearableapplication_visual
